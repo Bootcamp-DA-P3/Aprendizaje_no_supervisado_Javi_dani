@@ -59,4 +59,4 @@ No existe un algoritmo ni una métrica que funcione mejor en todos los casos: el
 ## Autores
 
 - Javier Carnero Frías · [@jcarfri](https://github.com/jcarfri)
-- Dani · [@usuario-de-dani](https://github.com/betiman88)
+- Dani · Dani(https://github.com/betiman88)
