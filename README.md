@@ -9,41 +9,52 @@ Aplicar técnicas de **aprendizaje no supervisado** (reducción de dimensionalid
 ## Notebooks
 
 ### 🍄 Setas (datos categóricos, con etiqueta)
-**Dataset:** [Mushroom Classification](https://www.kaggle.com/datasets/uciml/mushroom-classification)
 
 - Limpieza de nulos encubiertos y columnas constantes
 - One-Hot Encoding
 - Reducción de dimensionalidad con PCA y t-SNE
 - Random Forest como línea base supervisada
 - Clustering: K-Means, Aglomerativo, GMM y DBSCAN
-- Validación con la etiqueta real (ARI y NMI)
+- Validación de los clusters con la etiqueta real
 - Detección de anomalías con Isolation Forest
 
 ### 💳 Tarjetas de crédito (datos numéricos, sin etiqueta)
-**Dataset:** [Credit Card Dataset for Clustering](https://www.kaggle.com/datasets/arjunbhasin2013/ccdata)
 
 - EDA, imputación de nulos con la mediana y análisis del sesgo
-- Escalado con StandardScaler
+- Escalado de las variables
 - Reducción de dimensionalidad con PCA y t-SNE
 - Clustering: K-Means, Aglomerativo, GMM y DBSCAN
-- Validación con métricas internas (silhouette, Davies-Bouldin, Calinski-Harabasz)
+- Comparación de algoritmos con métricas internas
 - Interpretación de los segmentos de clientes para una estrategia de marketing
 - Detección de anomalías con Isolation Forest
 
-## Librerías
+## Datos
 
-Pandas · NumPy · Matplotlib · Seaborn · Plotly · Scikit-learn · SciPy
+| Dataset | Fuente |
+|---|---|
+| Setas | [Mushroom Classification (Kaggle)](https://www.kaggle.com/datasets/uciml/mushroom-classification) |
+| Tarjetas de crédito | [Credit Card Dataset for Clustering (Kaggle)](https://www.kaggle.com/datasets/arjunbhasin2013/ccdata) |
 
-## Cómo ejecutarlo
+Los CSV están incluidos en el repositorio, así que los notebooks se pueden ejecutar directamente tras clonarlo.
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate        # Windows
-source .venv/bin/activate     # Mac/Linux
-pip install -r requirements.txt
+## Estructura
+
+```
+├── credit_card/
+│   ├── data/
+│   └── Clustering-creditcard_notebook.ipynb
+├── mushrooms/
+│   ├── data/
+│   ├── Clustering-Mushrooms_notebook.ipynb
+│   └── Clustering-PCA_notebook.ipynb
+├── .gitignore
+├── requirements.txt
+└── README.md
 ```
 
-Abre los notebooks en VS Code o Jupyter, selecciona el kernel `.venv` y ejecuta todas las celdas.
+## Conclusión
+
+No existe un algoritmo ni una métrica que funcione mejor en todos los casos: el preprocesado, la medida de distancia y la forma de validar dependen del tipo de datos y de si se dispone o no de una etiqueta.
 
 ## Autores
 
